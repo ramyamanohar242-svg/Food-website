@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FastFood Corner 🍔</title>
+  <link rel="stylesheet" href="food.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="navbar">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="fast-food-vector-logo-restaurant-cook-chef-icon-FY6PMN-removebg-preview.png" alt="FastFood Corner">
+        <span>FastFood Corner</span>
+      </div>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" placeholder="Search food...">
+        <button>🔍</button>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Cart -->
+      <div class="cart">🛒 <span id="cart-count">0</span></div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="6377b23b-5709-4047-b480-924fdeb105d6-converted.png" alt="Hero Food 1">
+    <img src="244c6afe-7550-485e-8008-cc430d6532fa-converted.png" alt="Hero Food 2">
+    <div class="hero-content">
+      <h1>Fast & Delicious Food Delivered!</h1>
+      <p>Order your favorite meals online in just a few clicks.</p>
+      <button id="order-now">Order Now</button>
+    </div>
+  </section>
+
+  <!-- Night Food Menu Section -->
+  <section id="night-menu" class="menu">
+    <h2><strong>Popular Chennai Night Food Items</strong></h2>
+
+    <!-- Scroll Buttons -->
+    <button class="scroll-btn left" onclick="scrollMenu(-1)">⬅</button>
+    <button class="scroll-btn right" onclick="scrollMenu(1)">➡</button>
+
+    <div class="menu-items scroll-container">
+      <div class="card">
+        <div class="card-icon">🍔</div>
+        <h3><strong>Burger</strong></h3>
+        <p>Juicy beef or veggie burger perfect for a late-night snack.</p>
+        <button class="buy-btn">Order Now</button>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🍕</div>
+        <h3><strong>Pizza</strong></h3>
+        <p>Cheesy pizza with spicy toppings, ideal for midnight cravings.</p>
+        <button class="buy-btn">Order Now</button>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🍟</div>
+        <h3><strong>Fries</strong></h3>
+        <p>Crispy French fries served with ketchup or mayo.</p>
+        <button class="buy-btn">Order Now</button>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🌮</div>
+        <h3><strong>Tacos</strong></h3>
+        <p>Spicy chicken or paneer tacos for a late-night bite.</p>
+        <button class="buy-btn">Order Now</button>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🍛</div>
+        <h3><strong>Egg Biryani</strong></h3>
+        <p>Light yet flavorful biryani, perfect for night hunger.</p>
+        <button class="buy-btn">Order Now</button>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🥪</div>
+        <h3><strong>Sandwich</strong></h3>
+        <p>Veg or chicken sandwich with a spicy spread.</p>
+        <button class="buy-btn">Order Now</button>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🥟</div>
+        <h3><strong>Spring Roll</strong></h3>
+        <p>Crispy vegetable spring rolls, perfect for snacking late at night.</p>
+        <button class="buy-btn">Order Now</button>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🧆</div>
+        <h3><strong>Vada Pav</strong></h3>
+        <p>Spicy and tangy vada pav, a midnight street food favorite.</p>
+        <button class="buy-btn">Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Brand Section -->
+  <section id="brand" class="foodsec">
+    <h2 class="heading">What's on your mind?</h2>
+    <div class="food-items">
+      <div class="boxfood">
+        <div class="card-ficon">🍔</div>
+        <h3>Burger</h3>
+        <p class="para">Geetham Veg Restaurant</p>
+        <button class="buy-btn food">Buy</button>
+      </div>
+
+      <div class="boxfood">
+        <div class="card-ficon">🍕</div>
+        <h3>Pizza</h3>
+        <p class="para">Cheesy delight with fresh toppings.</p>
+        <button class="buy-btn food">Buy</button>
+      </div>
+
+      <div class="boxfood">
+        <div class="card-ficon">🍟</div>
+        <h3>Fries</h3>
+        <p class="para">Crispy golden fries.</p>
+        <button class="buy-btn food">Buy</button>
+      </div>
+
+      <div class="boxfood">
+        <div class="card-ficon">🥤</div>
+        <h3>Soda</h3>
+        <p class="para">Cold refreshing soda.</p>
+        <button class="buy-btn food">Buy</button>
+      </div>
+
+      <div class="boxfood">
+        <div class="card-ficon">🥪</div>
+        <h3>Sandwich</h3>
+        <p class="para">Delicious sandwich with fresh veggies.</p>
+        <button class="buy-btn food">Buy</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2 class="about head">About Us</h2>
+    <p>We serve fast, fresh, and tasty food delivered right to your door. Our goal is to make your online food ordering experience smooth and enjoyable!</p>
+    <div class="aboutimg">
+      <img src="360_F_912102578_dpR2r8IstjbBzQWgn2dAegf6SE2gDPNT.jpg" alt="About Image 1">
+      <img src="shangai-noodle-house-perungudi-chennai-noodle-retailers-gg7o1alab3.webp" alt="About Image 2">
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@fastfoodcorner.com</p>
+    <p>Phone: +123 456 7890</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+
+    <p>© 2025 FastFood Corner | All Rights Reserved</p>
+  </footer>
+
+  <!-- Scroll Script -->
+  <script>
+    function scrollMenu(direction) {
+      const container = document.querySelector('.scroll-container');
+      const scrollAmount = 300; // pixels per click
+      container.scrollBy({ left: direction * scrollAmount, behavior: 'smooth' });
+    }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
